@@ -20,6 +20,14 @@ Claude finds the setup skill, checks your system, clones the repo, builds it,
 and registers itself as an MCP server. You just provide your API token when
 asked — Claude does the rest.
 
+Or install a release:
+
+```bash
+npm i -g https://github.com/mnott/SeriousLetter-MCP/releases/latest/download/seriousletter-mcp.tgz
+```
+
+Update: `pai update --package seriousletter-mcp`. The npm registry is no longer updated; releases come from GitHub.
+
 
 ## Features
 
