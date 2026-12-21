@@ -24,3 +24,4 @@ dist/
 # Session notes and task tracking (local only)
 Notes/
 tasks/
+package-lock.json
